@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TB ERP: sistema de gestão integrado, por Renan Streck Donato</title>
+<meta name="description" content="Apresentação do TB ERP, sistema de gestão integrado com emissão fiscal, estoque, financeiro e vendas. Autoria e titularidade de Renan Streck Donato.">
+<style>
+  :root { --fundo: #f7f8fa; --cartao: #fff; --texto: #111827; --suave: #5b6472; --borda: #e3e6eb; --cor: #1d5cf0; }
+  @media (prefers-color-scheme: dark) {
+    :root { --fundo: #0e1116; --cartao: #171b22; --texto: #eef1f5; --suave: #a3acb9; --borda: #2a303a; --cor: #7aa2ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--fundo); color: var(--texto); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 60rem; margin: 0 auto; padding: 1.5rem 1.25rem 3rem; }
+  header { padding: 3rem 0 2rem; }
+  h1 { font-size: clamp(2rem, 6vw, 3rem); line-height: 1.1; margin: 0 0 .75rem; text-wrap: balance; }
+  h2 { font-size: 1.35rem; margin: 2.75rem 0 1rem; padding-left: .75rem; border-left: 4px solid var(--cor); }
+  h3 { font-size: 1rem; margin: 0 0 .25rem; }
+  p { margin: 0 0 .9rem; }
+  a { color: var(--cor); }
+  .selo { display: inline-block; font-size: .8rem; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--cor); margin-bottom: .75rem; }
+  .sub { font-size: 1.15rem; color: var(--suave); max-width: 44rem; }
+  .grade { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: .9rem; }
+  .cartao { background: var(--cartao); border: 1px solid var(--borda); border-radius: .75rem; padding: 1rem 1.1rem; }
+  .cartao p { margin: 0; color: var(--suave); font-size: .93rem; }
+  .tags { display: flex; flex-wrap: wrap; gap: .4rem; padding: 0; margin: 0; list-style: none; }
+  .tags li { border: 1px solid var(--borda); background: var(--cartao); border-radius: 99px; padding: .15rem .7rem; font-size: .85rem; }
+  .linha { display: grid; grid-template-columns: 8.5rem 1fr; gap: .25rem 1rem; padding: .8rem 0; border-top: 1px solid var(--borda); }
+  .linha time { color: var(--suave); font-size: .9rem; font-variant-numeric: tabular-nums; }
+  .linha p { margin: 0; color: var(--suave); font-size: .93rem; }
+  @media (max-width: 34rem) { .linha { grid-template-columns: 1fr; } }
+  .direitos { background: var(--cartao); border: 1px solid var(--borda); border-radius: .75rem; padding: 1.1rem 1.25rem; }
+  .direitos li { margin-bottom: .5rem; }
+  footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--borda); color: var(--suave); font-size: .85rem; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <span class="selo">Plataforma TB ERP · versão 0.9</span>
+    <h1>Gestão integrada, da venda à nota fiscal</h1>
+    <p class="sub">O TB ERP é um sistema de gestão pela internet para comércio e serviços: vendas, estoque, financeiro, ordens de serviço e documentos fiscais em um só lugar, com a marca da sua empresa.</p>
+  </header>
+
+  <h2>Funcionalidades</h2>
+  <div class="grade">
+    <div class="cartao"><h3>Vendas e frente de caixa</h3><p>Orçamentos, pedidos e PDV com leitor de código de barras, abertura, sangria e fechamento de caixa.</p></div>
+    <div class="cartao"><h3>Documentos fiscais</h3><p>NF-e, NFC-e e NFS-e no padrão nacional, com central de notas e notas recebidas.</p></div>
+    <div class="cartao"><h3>Estoque e compras</h3><p>Controle de saldo, pedidos de compra, tabelas de preço, precificação e entregas fracionadas.</p></div>
+    <div class="cartao"><h3>Financeiro</h3><p>Contas a pagar e a receber, caixas e bancos, fluxo de caixa e cobrança integrada ao Asaas.</p></div>
+    <div class="cartao"><h3>Serviços</h3><p>Ordens de serviço, contratos recorrentes, projetos e modelos de contrato.</p></div>
+    <div class="cartao"><h3>Módulos por segmento</h3><p>Restaurante (mesas, comandas e cozinha), crediário e condicional para vestuário.</p></div>
+    <div class="cartao"><h3>Assistente de inteligência artificial</h3><p>Consulta os dados da empresa em linguagem comum e só grava depois da confirmação do usuário.</p></div>
+    <div class="cartao"><h3>Multiempresa e marca própria</h3><p>Várias empresas na mesma conta, perfis de acesso, auditoria e revenda com a marca do parceiro.</p></div>
+    <div class="cartao"><h3>Integrações</h3><p>API, webhooks, importação de planilhas, impressos editáveis e mensagens automáticas.</p></div>
+  </div>
+
+  <h2>Tecnologias</h2>
+  <ul class="tags">
+    <li>PHP</li><li>Laravel</li><li>Filament</li><li>PostgreSQL</li><li>Docker</li><li>API REST e webhooks</li><li>Aplicativo web instalável (PWA)</li>
+  </ul>
+
+  <h2>Autor</h2>
+  <p><strong>Renan Streck Donato</strong> é profissional de tecnologia que une desenvolvimento, inteligência artificial, redes e infraestrutura, construindo soluções completas, da ideia à publicação. É o único autor e desenvolvedor do TB ERP.</p>
+
+  <h3 style="margin-top:1.5rem">Experiência</h3>
+  <div class="linha"><time>2026 até hoje</time><div><strong>Diretor Técnico e Sócio, Prosa IA</strong><p>Caxias do Sul, RS. Arquitetura técnica da plataforma de atendimento multicanal com IA integrada ao WhatsApp Business.</p></div></div>
+  <div class="linha"><time>2018 até hoje</time><div><strong>Sócio Administrador e Analista de TI, Terabyte Soluções em TI</strong><p>São Borja, RS. Consultoria e serviços gerenciados de TI, desenvolvimento de sistemas de gestão e de conformidade com a LGPD, redes e suporte.</p></div></div>
+  <div class="linha"><time>2015 até hoje</time><div><strong>Técnico em Informática e Coordenador de Inovação, Prefeitura de São Borja</strong><p>Direção do Departamento de TI (2016 a 2019 e desde 2023), redes de fibra óptica, servidores, segurança e governança de TI.</p></div></div>
+  <div class="linha"><time>2009 a 2019</time><div><strong>Orientador Educacional e Professor de TI, Senac RS</strong><p>Docência e coordenação em cursos técnicos de informática: programação, redes e bancos de dados.</p></div></div>
+
+  <h3 style="margin-top:1.5rem">Formação</h3>
+  <div class="linha"><time>2025, em curso</time><div><strong>Mestrado em Comunicação e Indústria Criativa, UNIPAMPA</strong><p>Pesquisa sobre a aplicação de inteligência artificial à comunicação.</p></div></div>
+  <div class="linha"><time>2021 a 2026</time><div><strong>Cinco pós-graduações</strong><p>Business Intelligence, Big Data e IA; Marketing Digital; Segurança de Redes de Computadores; Cybercrime e Cybersecurity; Docência em Ciência e Tecnologia da Informação.</p></div></div>
+  <div class="linha"><time>2010 a 2017</time><div><strong>Tecnologia da Informação e Sistemas para Internet, UNISUL</strong><p>Dois cursos superiores de tecnologia.</p></div></div>
+  <div class="linha"><time>Certificações</time><div><p>Ubiquiti (UFSP, URSCA, UNS), MikroTik MTCNA, GPON e XGS-PON, LGPD, cibersegurança, pfSense e ICP-Brasil (Agente de Registro).</p></div></div>
+
+  <h3 style="margin-top:1.5rem">Áreas e tecnologias em que atua</h3>
+  <ul class="tags">
+    <li>PHP e Laravel</li><li>TypeScript</li><li>React e Next.js</li><li>Node.js</li><li>Modelos de IA e automação</li><li>WhatsApp Business API</li><li>Linux e nuvem</li><li>CI/CD</li><li>Redes TCP/IP</li><li>Ubiquiti e MikroTik</li><li>pfSense</li><li>Zabbix</li><li>GLPI</li><li>LGPD</li>
+  </ul>
+
+  <h3 style="margin-top:1.5rem">Contato</h3>
+  <ul class="tags">
+    <li><a href="https://site.renandonato.online">site.renandonato.online</a></li>
+    <li><a href="mailto:renan.donato.rsd@gmail.com">renan.donato.rsd@gmail.com</a></li>
+    <li><a href="https://wa.me/5555984089806">WhatsApp</a></li>
+    <li><a href="https://linkedin.com/in/renandonato">LinkedIn</a></li>
+    <li><a href="https://github.com/renanstreckdonato">GitHub</a></li>
+    <li><a href="https://instagram.com/renanstreckdonato">Instagram</a></li>
+    <li><a href="http://lattes.cnpq.br/5740518986252369">Lattes</a></li>
+    <li><a href="https://orcid.org/0009-0003-0553-5944">ORCID</a></li>
+  </ul>
+
+  <h2>Parceiros comerciais</h2>
+  <div class="grade">
+    <div class="cartao"><h3>Terabyte Soluções em TI</h3><p>CNPJ 30.713.195/0001-88. Comercialização, implantação e suporte.</p></div>
+    <div class="cartao"><h3>Prosa Labs</h3><p>CNPJ 62.793.163/0001-26. Comercialização, implantação e suporte.</p></div>
+  </div>
+
+  <h2>Autoria e direitos</h2>
+  <div class="direitos">
+    <ul>
+      <li>O TB ERP é um programa de computador de autoria e titularidade exclusivas de <strong>Renan Streck Donato</strong>, protegido pelas Leis 9.609/1998 e 9.610/1998. Todos os direitos são reservados ao autor.</li>
+      <li>A <strong>Terabyte Soluções em TI</strong> (CNPJ 30.713.195/0001-88) e a <strong>Prosa Labs</strong> (CNPJ 62.793.163/0001-26) são parceiras comerciais da plataforma, licenciadas pelo autor para comercializar, implantar e dar suporte ao sistema. Essa licença não transfere a elas a titularidade do software.</li>
+      <li>É proibido copiar, modificar, descompilar, fazer engenharia reversa, revender ou sublicenciar o sistema, no todo ou em parte, sem autorização por escrito do autor.</li>
+      <li>O uso do sistema com a marca de uma empresa ou de um parceiro (marca própria) não muda a titularidade.</li>
+      <li>Este repositório contém apenas esta página de apresentação. O código-fonte do TB ERP não é público.</li>
+    </ul>
+  </div>
+
+  <footer>© 2026 Renan Streck Donato. Todos os direitos reservados.</footer>
+</main>
+</body>
+</html>
